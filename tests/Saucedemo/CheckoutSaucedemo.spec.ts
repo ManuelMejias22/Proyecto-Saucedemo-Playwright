@@ -1,9 +1,9 @@
 // TC-005 Acceder al Checkout
 
 import { test, expect } from '@playwright/test'; // Importamos las herramientas para ejecutar y verificar el test.
-import { LoginPage } from '../pages/LoginPage'; // Importamos la clase de inicio de sesión.
-import { CatalogPage } from '../pages/CatalogPage'; // Importamos la clase del catálogo.
-import { CheckoutPage } from '../pages/CheckoutPage'; // Importamos la clase del carrito y checkout.
+import { LoginPage } from '../../pages/Saucedemo/LoginPage'; // Importamos la clase de inicio de sesión.
+import { CatalogPage } from '../../pages/Saucedemo/CatalogPage'; // Importamos la clase del catálogo.
+import { CheckoutPage } from '../../pages/Saucedemo/CheckoutPage'; // Importamos la clase del carrito y checkout.
 
 test('Debe permitir iniciar el checkout', async ({ page }) => { // Definimos el test que comprueba el acceso al checkout.
   const loginPage = new LoginPage(page); // Creamos el objeto de inicio de sesión.
