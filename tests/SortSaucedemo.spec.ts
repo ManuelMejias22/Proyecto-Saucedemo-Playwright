@@ -1,8 +1,8 @@
 // TC-002 Ordenar productos en el carrito
 
 import { test, expect } from '@playwright/test'; // Importamos las herramientas de pruebas y aserciones.
-import { LoginPage } from '../../pages/Saucedemo/LoginPage'; // Importamos la clase del inicio de sesión.
-import { CatalogPage } from '../../pages/Saucedemo/CatalogPage'; // Importamos la clase del catálogo.
+import { LoginPage } from '../pages/LoginPage'; // Importamos la clase del inicio de sesión.
+import { CatalogPage } from '../pages/CatalogPage'; // Importamos la clase del catálogo.
 
 test('Debe ordenar productos por precio de menor a mayor', async ({ page }) => { // Definimos el test de ordenamiento.
   const loginPage = new LoginPage(page); // Creamos el objeto para iniciar sesión.

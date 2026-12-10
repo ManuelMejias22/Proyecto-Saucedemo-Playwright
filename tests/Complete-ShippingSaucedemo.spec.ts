@@ -1,9 +1,9 @@
 // TC-006 Completar Datos de Envío
 
 import { test, expect } from '@playwright/test'; // Importamos las herramientas de pruebas.
-import { LoginPage } from '../../pages/Saucedemo/LoginPage'; // Importamos las acciones de inicio de sesión.
-import { CatalogPage } from '../../pages/Saucedemo/CatalogPage'; // Importamos las acciones del catálogo.
-import { CheckoutPage } from '../../pages/Saucedemo/CheckoutPage'; // Importamos las acciones del checkout.
+import { LoginPage } from '../pages/LoginPage'; // Importamos las acciones de inicio de sesión.
+import { CatalogPage } from '../pages/CatalogPage'; // Importamos las acciones del catálogo.
+import { CheckoutPage } from '../pages/CheckoutPage'; // Importamos las acciones del checkout.
 
 test('Debe permitir completar los datos de envío', async ({ page }) => { // Definimos el test de los datos de envío.
   const loginPage = new LoginPage(page); // Creamos el objeto para iniciar sesión.

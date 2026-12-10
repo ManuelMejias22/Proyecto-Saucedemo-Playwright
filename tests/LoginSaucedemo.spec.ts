@@ -1,7 +1,7 @@
 // TC-001 Iniciar Sesion Correctamente
 
 import { test, expect } from '@playwright/test'; // Importamos las herramientas para ejecutar el test y verificar resultados.
-import { LoginPage } from '../../pages/Saucedemo/LoginPage'; // Importamos la clase que contiene las acciones del inicio de sesión.
+import { LoginPage } from '../pages/LoginPage'; // Importamos la clase que contiene las acciones del inicio de sesión.
 
 test('Debe iniciar sesión correctamente', async ({ page }) => { // Definimos un test y recibimos una página nueva de Playwright.
   const loginPage = new LoginPage(page); // Creamos el objeto que nos permite utilizar los métodos de LoginPage.

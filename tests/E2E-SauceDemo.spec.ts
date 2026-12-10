@@ -4,9 +4,9 @@ import { test } from '@playwright/test';
 //import { LoginPage } from '../pages/LoginPage';
 //import { CatalogPage } from '../pages/CatalogPage';
 //import { CheckoutPage } from '../pages/CheckoutPage';
-import { LoginPage } from '../../pages/Saucedemo/LoginPage';
-import { CatalogPage } from '../../pages/Saucedemo/CatalogPage';
-import { CheckoutPage } from '../../pages/Saucedemo/CheckoutPage';
+import { LoginPage } from '../pages/LoginPage';
+import { CatalogPage } from '../pages/CatalogPage';
+import { CheckoutPage } from '../pages/CheckoutPage';
 
 test.describe('Flujo completo de compra en SauceDemo', () => {
 
