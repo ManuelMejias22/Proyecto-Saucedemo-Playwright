@@ -24,7 +24,7 @@ El proyecto implementa una estrategia de prueba híbrida que abarca tanto **prue
 │   ├── LoginPage.ts                          # Selectores y métodos de inicio de sesión
 │   ├── CatalogPage.ts                        # Selectores y acciones de la vista de productos
 │   └── CheckoutPage.ts                       # Selectores y lógica del carrito y proceso de compra
-├── tests/                                    # Suites de Pruebas
+├── test/                                     # Suites de Pruebas
 │   ├── login.spec.ts                         # Pruebas atómicas de Inicio de Sesión
 │   ├── cart.spec.ts                          # Pruebas atómicas de manipulación del Carrito
 │   ├── cart-items.spec.ts                    # Pruebas atómicas de ítems específicos en Carrito
