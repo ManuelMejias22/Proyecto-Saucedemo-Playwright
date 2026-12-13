@@ -25,13 +25,13 @@ El proyecto implementa una estrategia de prueba híbrida que abarca tanto **prue
 │   ├── CatalogPage.ts                        # Selectores y acciones de la vista de productos
 │   └── CheckoutPage.ts                       # Selectores y lógica del carrito y proceso de compra
 ├── tests/                                    # Suites de Pruebas
-│   ├── LoginSaucedemo.spec.ts                # Pruebas atómicas de Inicio de Sesión
-│   ├── CartSaucedemo.spec.ts                 # Pruebas atómicas de manipulación del Carrito
-│   ├── Cart-ItemsSaucedemo.spec.ts           # Pruebas atómicas de ítems específicos en Carrito
-│   ├── CheckoutSaucedemo.spec.ts             # Pruebas atómicas de navegación hacia el Checkout
-│   ├── Complete-ShippingSaucedemo.spec.ts    # Pruebas atómicas de datos de envío y confirmación
-│   ├── SortSaucedemo.spec.ts                 # Pruebas atómicas de ordenamiento de productos
-│   └── E2E-SauceDemo.spec.ts                 # Flujo completo E2E de compra
+│   ├── login.spec.ts                         # Pruebas atómicas de Inicio de Sesión
+│   ├── cart.spec.ts                          # Pruebas atómicas de manipulación del Carrito
+│   ├── cart-items.spec.ts                    # Pruebas atómicas de ítems específicos en Carrito
+│   ├── checkout.spec.ts                      # Pruebas atómicas de navegación hacia el Checkout
+│   ├── checkout-shipping.spec.ts             # Pruebas atómicas de datos de envío y confirmación
+│   ├── catalog-sort.spec.ts                  # Pruebas atómicas de ordenamiento de productos
+│   └── e2e.purchase.spec.ts                  # Flujo completo E2E de compra
 ├── playwright.config.ts                      # Configuración global de Playwright
 ├── package.json                              # Dependencias y scripts del proyecto
 └── README.md                                 # Documentación del proyecto
@@ -80,15 +80,16 @@ Bash
 npx playwright show-report
 ```
 
-## Características del Projecto
+## Características del Proyecto
 
 * **Arquitectura Page Object Model (POM):** Separación clara entre la lógica de interfaz/interacción (`pages/`) y la lógica de pruebas (`tests/`).
 
-* **Suite de Pruebas Atómicas:** Casos de prueba modulares e independientes (`Login`, `Cart`, `Checkout`, `Shipping`, `Sort`) diseñados para aislar fallos de forma rápida y permitir ejecuciones en paralelo eficaces.
+* **Suite de Pruebas Atómicas:** Casos de prueba modulares e independientes (`login`, `cart`, `checkout`, `shipping`, `sort`) diseñados para aislar fallos de forma rápida y permitir ejecuciones en paralelo eficaces.
 
-* **Flujo Crítico End-to-End (E2E):** Prueba integral de punta a punta (`E2E-SauceDemo.spec.ts`) que simula la experiencia real de un usuario realizando una compra completa.
+* **Flujo Crítico End-to-End (E2E):** Prueba integral de punta a punta (`e2e-purchase.spec.ts`) que simula la experiencia real de un usuario realizando una compra completa.
 
 * **Assertions Robustos y Locators Resilientes:** Uso prioritario de locators orientados a accesibilidad (`getByRole`, `getByTestId`) y validaciones explícitas de estado.
 
 **Contacto:**
 Email: manuelalejandromejiasaular@gmail.com
+Linkedin: https://www.linkedin.com/in/manuel-mejias-9976b33a9/
